@@ -37,4 +37,4 @@ Built for make.fun. Referral: x90fkarn
 ![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/xomgenit/kitchen-perfumery-dec15/rank.svg)
 ![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/xomgenit/kitchen-perfumery-dec15/reward.svg)
 
-Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
+[View the bounty on make.fun](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
