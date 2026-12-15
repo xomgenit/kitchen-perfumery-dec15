@@ -32,3 +32,9 @@ MIT — see [LICENSE](LICENSE).
 ---
 
 Built for make.fun. Referral: x90fkarn
+
+![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)
+![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/xomgenit/kitchen-perfumery-dec15/rank.svg)
+![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/xomgenit/kitchen-perfumery-dec15/reward.svg)
+
+Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
